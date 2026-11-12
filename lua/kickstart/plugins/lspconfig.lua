@@ -102,7 +102,7 @@ local servers = {
   },
   gopls = {},
   cmake = {},
-  basedpyright = { disableOrganizeImports = true },
+  pyrefly = {},
   rust_analyzer = {
     settings = {
       ['rust-analyzer'] = {
