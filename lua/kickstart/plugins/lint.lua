@@ -4,7 +4,6 @@ vim.pack.add { 'https://github.com/mfussenegger/nvim-lint' }
 
 local lint = require 'lint'
 lint.linters_by_ft = {
-  python = { 'ruff' },
   dockerfile = { 'hadolint' },
   json = { 'jsonlint' },
   markdown = { 'markdownlint' },

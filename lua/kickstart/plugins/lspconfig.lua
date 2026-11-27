@@ -103,6 +103,7 @@ local servers = {
   gopls = {},
   cmake = {},
   pyrefly = {},
+  ruff = {},
   rust_analyzer = {
     settings = {
       ['rust-analyzer'] = {
